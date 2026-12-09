@@ -1,0 +1,527 @@
+{
+  "lastChecked": null,
+  "timeZone": "Pacific/Auckland",
+  "health": {
+    "F1": "Not yet run",
+    "Supercars": "Not yet run",
+    "SailGP": "Not yet run",
+    "All Blacks": "Not yet run",
+    "America's Cup": "Not yet run"
+  },
+  "events": [
+    {
+      "sport": "SailGP",
+      "title": "Hong Kong Sail Grand Prix",
+      "date": "2027-01-23",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://sailgp.com/"
+    },
+    {
+      "sport": "Supercars",
+      "title": "Sydney Super 440",
+      "date": "2027-02-26",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.supercars.com/calendar"
+    },
+    {
+      "sport": "F1",
+      "title": "Bahrain Grand Prix weekend",
+      "date": "2027-03-12",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "Supercars",
+      "title": "Tasmania Super 440",
+      "date": "2027-03-12",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.supercars.com/calendar"
+    },
+    {
+      "sport": "F1",
+      "title": "Saudi Arabian Grand Prix weekend",
+      "date": "2027-03-19",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "Supercars",
+      "title": "Melbourne SuperSprint",
+      "date": "2027-04-01",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.supercars.com/calendar"
+    },
+    {
+      "sport": "F1",
+      "title": "Australian Grand Prix weekend",
+      "date": "2027-04-02",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "SailGP",
+      "title": "San Francisco Sail Grand Prix",
+      "date": "2027-04-03",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://sailgp.com/"
+    },
+    {
+      "sport": "F1",
+      "title": "Japanese Grand Prix weekend",
+      "date": "2027-04-09",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "F1",
+      "title": "Chinese Grand Prix weekend",
+      "date": "2027-04-16",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "F1",
+      "title": "Miami Grand Prix weekend",
+      "date": "2027-04-30",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "SailGP",
+      "title": "Bermuda Sail Grand Prix",
+      "date": "2027-05-01",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://sailgp.com/"
+    },
+    {
+      "sport": "Supercars",
+      "title": "Christchurch Super 440",
+      "date": "2027-05-07",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.supercars.com/calendar"
+    },
+    {
+      "sport": "Supercars",
+      "title": "Taupō Super 440",
+      "date": "2027-05-14",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.supercars.com/calendar"
+    },
+    {
+      "sport": "SailGP",
+      "title": "Halifax Sail Grand Prix",
+      "date": "2027-05-15",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://sailgp.com/"
+    },
+    {
+      "sport": "F1",
+      "title": "Canadian Grand Prix weekend",
+      "date": "2027-05-21",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "America's Cup",
+      "title": "Challenger selection series begins",
+      "date": "2027-05-22",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.americascup.com/"
+    },
+    {
+      "sport": "F1",
+      "title": "Monaco Grand Prix weekend",
+      "date": "2027-06-04",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "SailGP",
+      "title": "New York Sail Grand Prix",
+      "date": "2027-06-05",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://sailgp.com/"
+    },
+    {
+      "sport": "F1",
+      "title": "Portuguese Grand Prix weekend",
+      "date": "2027-06-18",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "Supercars",
+      "title": "Darwin",
+      "date": "2027-06-18",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.supercars.com/calendar"
+    },
+    {
+      "sport": "America's Cup",
+      "title": "Challenger selection final window begins",
+      "date": "2027-06-26",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.americascup.com/"
+    },
+    {
+      "sport": "F1",
+      "title": "British Grand Prix weekend",
+      "date": "2027-07-02",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "F1",
+      "title": "Austrian Grand Prix weekend",
+      "date": "2027-07-09",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "Supercars",
+      "title": "Townsville",
+      "date": "2027-07-09",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.supercars.com/calendar"
+    },
+    {
+      "sport": "All Blacks",
+      "title": "New Zealand v South Africa — Auckland",
+      "date": "2027-07-10",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.allblacks.com/team/all-blacks/fixtures"
+    },
+    {
+      "sport": "America's Cup",
+      "title": "America's Cup Match begins",
+      "date": "2027-07-10",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.americascup.com/"
+    },
+    {
+      "sport": "All Blacks",
+      "title": "New Zealand v South Africa — Christchurch",
+      "date": "2027-07-17",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.allblacks.com/team/all-blacks/fixtures"
+    },
+    {
+      "sport": "F1",
+      "title": "Belgian Grand Prix weekend",
+      "date": "2027-07-23",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "SailGP",
+      "title": "Great Britain Sail Grand Prix",
+      "date": "2027-07-24",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://sailgp.com/"
+    },
+    {
+      "sport": "F1",
+      "title": "Hungarian Grand Prix weekend",
+      "date": "2027-07-30",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "Supercars",
+      "title": "Perth",
+      "date": "2027-08-06",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.supercars.com/calendar"
+    },
+    {
+      "sport": "All Blacks",
+      "title": "New Zealand v Australia — Auckland",
+      "date": "2027-08-07",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.allblacks.com/team/all-blacks/fixtures"
+    },
+    {
+      "sport": "SailGP",
+      "title": "Sassnitz Sail Grand Prix",
+      "date": "2027-08-14",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://sailgp.com/"
+    },
+    {
+      "sport": "Supercars",
+      "title": "Sandown",
+      "date": "2027-08-27",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.supercars.com/calendar"
+    },
+    {
+      "sport": "F1",
+      "title": "Italian Grand Prix weekend",
+      "date": "2027-09-03",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "SailGP",
+      "title": "Valencia Sail Grand Prix",
+      "date": "2027-09-04",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://sailgp.com/"
+    },
+    {
+      "sport": "F1",
+      "title": "Spanish Grand Prix weekend",
+      "date": "2027-09-10",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "SailGP",
+      "title": "Italy Sail Grand Prix",
+      "date": "2027-09-11",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://sailgp.com/"
+    },
+    {
+      "sport": "Supercars",
+      "title": "The Bend",
+      "date": "2027-09-17",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.supercars.com/calendar"
+    },
+    {
+      "sport": "All Blacks",
+      "title": "New Zealand v Scotland — Dunedin",
+      "date": "2027-09-17",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.allblacks.com/team/all-blacks/fixtures"
+    },
+    {
+      "sport": "F1",
+      "title": "Azerbaijan Grand Prix weekend",
+      "date": "2027-09-24",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "F1",
+      "title": "Turkish Grand Prix weekend",
+      "date": "2027-10-01",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "All Blacks",
+      "title": "Rugby World Cup tournament begins (match schedule TBC)",
+      "date": "2027-10-01",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.allblacks.com/team/all-blacks/fixtures"
+    },
+    {
+      "sport": "Supercars",
+      "title": "Bathurst 1000",
+      "date": "2027-10-07",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.supercars.com/calendar"
+    },
+    {
+      "sport": "F1",
+      "title": "Singapore Grand Prix weekend",
+      "date": "2027-10-08",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "SailGP",
+      "title": "Rio Sail Grand Prix",
+      "date": "2027-10-09",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://sailgp.com/"
+    },
+    {
+      "sport": "F1",
+      "title": "United States Grand Prix weekend",
+      "date": "2027-10-22",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "Supercars",
+      "title": "Gold Coast",
+      "date": "2027-10-22",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.supercars.com/calendar"
+    },
+    {
+      "sport": "F1",
+      "title": "Mexico City Grand Prix weekend",
+      "date": "2027-10-29",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "F1",
+      "title": "São Paulo Grand Prix weekend",
+      "date": "2027-11-05",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "Supercars",
+      "title": "Phillip Island",
+      "date": "2027-11-05",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.supercars.com/calendar"
+    },
+    {
+      "sport": "F1",
+      "title": "Las Vegas Grand Prix weekend",
+      "date": "2027-11-18",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "SailGP",
+      "title": "Dubai Sail Grand Prix",
+      "date": "2027-11-20",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://sailgp.com/"
+    },
+    {
+      "sport": "Supercars",
+      "title": "Adelaide Grand Final",
+      "date": "2027-11-25",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.supercars.com/calendar"
+    },
+    {
+      "sport": "F1",
+      "title": "Qatar Grand Prix weekend",
+      "date": "2027-12-03",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    },
+    {
+      "sport": "F1",
+      "title": "Abu Dhabi Grand Prix weekend",
+      "date": "2027-12-10",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
+    }
+  ],
+  "note": "Date-only placeholder events are not confirmed viewing times. Live checks cannot guarantee full coverage."
+}
