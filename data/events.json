@@ -1,12 +1,12 @@
 {
-  "lastChecked": null,
+  "lastChecked": "2026-12-09T01:40:03.701942+00:00",
   "timeZone": "Pacific/Auckland",
   "health": {
-    "F1": "Not yet run",
-    "Supercars": "Not yet run",
-    "SailGP": "Not yet run",
-    "All Blacks": "Not yet run",
-    "America's Cup": "Not yet run"
+    "F1": "Retained previous entries; feed unavailable: No 2027 races yet in data feed",
+    "All Blacks": "No suitable structured events; seed retained",
+    "Supercars": "No suitable structured events; seed retained",
+    "SailGP": "No suitable structured events; seed retained",
+    "America's Cup": "No suitable structured events; seed retained"
   },
   "events": [
     {
@@ -361,15 +361,6 @@
       "source": "https://sailgp.com/"
     },
     {
-      "sport": "Supercars",
-      "title": "The Bend",
-      "date": "2027-09-17",
-      "kind": "Event",
-      "start": null,
-      "status": "Date only — time TBC; verify official schedule",
-      "source": "https://www.supercars.com/calendar"
-    },
-    {
       "sport": "All Blacks",
       "title": "New Zealand v Scotland — Dunedin",
       "date": "2027-09-17",
@@ -379,18 +370,18 @@
       "source": "https://www.allblacks.com/team/all-blacks/fixtures"
     },
     {
-      "sport": "F1",
-      "title": "Azerbaijan Grand Prix weekend",
-      "date": "2027-09-24",
+      "sport": "Supercars",
+      "title": "The Bend",
+      "date": "2027-09-17",
       "kind": "Event",
       "start": null,
       "status": "Date only — time TBC; verify official schedule",
-      "source": "https://www.formula1.com/en/racing/2027"
+      "source": "https://www.supercars.com/calendar"
     },
     {
       "sport": "F1",
-      "title": "Turkish Grand Prix weekend",
-      "date": "2027-10-01",
+      "title": "Azerbaijan Grand Prix weekend",
+      "date": "2027-09-24",
       "kind": "Event",
       "start": null,
       "status": "Date only — time TBC; verify official schedule",
@@ -404,6 +395,15 @@
       "start": null,
       "status": "Date only — time TBC; verify official schedule",
       "source": "https://www.allblacks.com/team/all-blacks/fixtures"
+    },
+    {
+      "sport": "F1",
+      "title": "Turkish Grand Prix weekend",
+      "date": "2027-10-01",
+      "kind": "Event",
+      "start": null,
+      "status": "Date only — time TBC; verify official schedule",
+      "source": "https://www.formula1.com/en/racing/2027"
     },
     {
       "sport": "Supercars",
@@ -523,5 +523,12 @@
       "source": "https://www.formula1.com/en/racing/2027"
     }
   ],
-  "note": "Date-only placeholder events are not confirmed viewing times. Live checks cannot guarantee full coverage."
+  "note": "Date-only placeholder events are not confirmed viewing times. Live checks cannot guarantee full coverage.",
+  "sources": {
+    "F1": "https://api.jolpi.ca/ergast/f1/2027.json?limit=100",
+    "All Blacks": "https://www.allblacks.com/team/all-blacks/fixtures",
+    "Supercars": "https://www.supercars.com/calendar",
+    "SailGP": "https://sailgp.com/",
+    "America's Cup": "https://www.americascup.com/"
+  }
 }
